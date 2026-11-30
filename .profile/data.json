@@ -1,8 +1,8 @@
 {
- "key": "29d7d20c",
+ "key": "83fc1e33",
  "stars": 3,
- "contributions": 829,
- "repos": 25,
+ "contributions": 826,
+ "repos": 22,
  "followers": 4,
  "languages": [
   [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 7,
+  "current": 0,
   "longest": 21
  },
  "pins": [
@@ -204,27 +208,9 @@
    "topics": []
   },
   {
-   "name": "petclinic_integration_test",
-   "url": "https://github.com/Joxquin/petclinic_integration_test",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  },
-  {
    "name": "ii-p3drovfx",
    "url": "https://github.com/Joxquin/ii-p3drovfx",
    "text": "a material 3 expressive shell for hyprland based on illogical-impulse",
-   "fork": true,
-   "stars": 0,
-   "language": "QML",
-   "topics": []
-  },
-  {
-   "name": "end4-pC",
-   "url": "https://github.com/Joxquin/end4-pC",
-   "text": "Custom end4",
    "fork": true,
    "stars": 0,
    "language": "QML",
@@ -237,15 +223,6 @@
    "fork": false,
    "stars": 0,
    "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "dots-hyprland",
-   "url": "https://github.com/Joxquin/dots-hyprland",
-   "text": "Usability-first dotfiles",
-   "fork": true,
-   "stars": 0,
-   "language": "QML",
    "topics": []
   },
   {
