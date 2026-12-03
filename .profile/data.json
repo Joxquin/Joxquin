@@ -1,5 +1,5 @@
 {
- "key": "656765ea",
+ "key": "63f4aee2",
  "stars": 3,
  "contributions": 853,
  "repos": 23,
@@ -19,7 +19,7 @@
   ],
   [
    "Kotlin",
-   4539362
+   4540675
   ],
   [
    "C",
@@ -31,7 +31,7 @@
   ],
   [
    "HTML",
-   57420
+   58490
   ]
  ],
  "days": [
@@ -128,9 +128,13 @@
    {
     "c": 6,
     "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
    null,
    null
   ]
