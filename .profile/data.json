@@ -1,8 +1,8 @@
 {
- "key": "4f779c6b",
+ "key": "237d9921",
  "stars": 3,
- "contributions": 858,
- "repos": 23,
+ "contributions": 847,
+ "repos": 21,
  "followers": 3,
  "languages": [
   [
@@ -19,7 +19,7 @@
   ],
   [
    "Kotlin",
-   3514852
+   3506005
   ],
   [
    "C",
@@ -62,7 +62,7 @@
     "today": false
    },
    {
-    "c": 13,
+    "c": 2,
     "day": 27,
     "today": false
    },
@@ -89,7 +89,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 5,
     "day": 2,
     "today": false
    },
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 21
  },
  "pins": [
@@ -179,24 +183,6 @@
     "material-ui",
     "miuix"
    ]
-  },
-  {
-   "name": "PomodoroTec-Lab15",
-   "url": "https://github.com/Joxquin/PomodoroTec-Lab15",
-   "text": "",
-   "fork": true,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "MobilesLab14",
-   "url": "https://github.com/Joxquin/MobilesLab14",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
   },
   {
    "name": "SpringK-SemaforoPlus",
