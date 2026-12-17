@@ -1,8 +1,8 @@
 {
- "key": "2d32db86",
+ "key": "562fc923",
  "stars": 3,
- "contributions": 852,
- "repos": 21,
+ "contributions": 782,
+ "repos": 20,
  "followers": 3,
  "languages": [
   [
@@ -11,11 +11,11 @@
   ],
   [
    "Java",
-   19079419
+   18971605
   ],
   [
    "C++",
-   4724997
+   4577067
   ],
   [
    "Kotlin",
@@ -23,15 +23,15 @@
   ],
   [
    "C",
-   822762
+   506928
   ],
   [
    "JavaScript",
-   571079
+   400820
   ],
   [
    "HTML",
-   58490
+   57812
   ]
  ],
  "days": [
@@ -42,17 +42,17 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 0,
     "day": 30,
     "today": false
    },
    {
-    "c": 12,
+    "c": 4,
     "day": 1,
     "today": false
    },
    {
-    "c": 5,
+    "c": 3,
     "day": 2,
     "today": false
    },
@@ -128,9 +128,13 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
@@ -195,15 +199,6 @@
    "fork": true,
    "stars": 1,
    "language": "QML",
-   "topics": []
-  },
-  {
-   "name": "SpringK-SemaforoPlus",
-   "url": "https://github.com/Joxquin/SpringK-SemaforoPlus",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "C",
    "topics": []
   },
   {
