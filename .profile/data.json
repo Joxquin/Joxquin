@@ -1,8 +1,8 @@
 {
- "key": "606499a7",
+ "key": "5647550d",
  "stars": 3,
- "contributions": 785,
- "repos": 21,
+ "contributions": 787,
+ "repos": 22,
  "followers": 3,
  "languages": [
   [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 30,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 21
  },
  "pins": [
@@ -195,6 +195,15 @@
    "fork": true,
    "stars": 1,
    "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "root-my-s24",
+   "url": "https://github.com/Joxquin/root-my-s24",
+   "text": "Using CVE-2026-43499/CVE-2026-98260 to root your Galaxy S24 Series(SM-S92X0 ,(China / Hong Kong SAR / Taiwan))",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
    "topics": []
   },
   {
